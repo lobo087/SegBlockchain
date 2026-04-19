@@ -73,5 +73,5 @@ def cifrado_asimetrico(mensaje):
 # MAIN
 # =============================================
 if __name__ == "__main__":
-    mensaje = "Hola Blockchain"
+    mensaje = "Los algoritmos simétricos son el caballo de batalla de la criptografía moderna debido a su velocidad y eficiencia al manejar grandes cantidades de datos A diferencia de lo"
     cifrado_asimetrico(mensaje)

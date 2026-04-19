@@ -21,7 +21,7 @@ import base64
 # =============================================
 def cifrado_simetrico(mensaje):
     print("🔐 Cifrado Simétrico con AES-256")
-    password = b"clave_secreta"
+    password = b"clave_maestraDelMundoMundial"
     print(f"🔑 Clave compartida (derivada de contraseña): {password.decode()}")
 
     salt = os.urandom(16)
@@ -57,5 +57,5 @@ def cifrado_simetrico(mensaje):
 # MAIN
 # =============================================
 if __name__ == "__main__":
-    mensaje = "Hola Blockchain"
+    mensaje = "Los algoritmos simétricos son el caballo de batalla de la criptografía moderna debido a su velocidad y eficiencia al manejar grandes cantidades de datos A diferencia de lo"
     cifrado_simetrico(mensaje)
